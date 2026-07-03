@@ -6,9 +6,9 @@ I bridge the gap between robust system architecture, scalable web development, a
 
 - 🔭 Currently working on **Advanced CRM Automations & Hybrid Web Architectures**
 - 🌱 Deep diving into **Generative AI integrations & automated data extraction pipelines**
-- 🌍 Based in **Istanbul**
+- 🌍 Based in **UK**
 - 💬 Ask me about **System Design, Next.js, Node.js, Custom WordPress Architectures, and Technical SEO**
-- 📫 Reach me directly at: **faradimforogh@gmail.com**
+- 📫 Reach me directly at: **nightweb.ir@gmail.com**
 
 ---
 
