@@ -1,41 +1,51 @@
-# Hi there, I'm Mohamed Kermani 👋
-
-### Senior System Architect & Full-Stack Engineer
-
-I bridge the gap between robust system architecture, scalable web development, and AI-driven solutions. With a strong focus on clean code (SOLID principles) and high-fidelity operational logic, I engineer digital ecosystems designed to scale and perform flawlessly under pressure.
-
-- 🔭 Currently working on **Advanced CRM Automations & Hybrid Web Architectures**
-- 🌱 Deep diving into **Generative AI integrations & automated data extraction pipelines**
-- 🌍 Based in **UK**
-- 💬 Ask me about **System Design, Next.js, Node.js, Custom WordPress Architectures, and Technical SEO**
-- 📫 Reach me directly at: **nightweb.ir@gmail.com**
-
----
-
-### 💻 Core Tech Stack & Tools
-
-**Architecture & Backend:**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Linux](https://img.shields.io/badge/AlmaLinux_Server-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Frontend & Web:**
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3_&_UI/UX-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Marketing, Data & AI:**
-![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=google-ads&logoColor=white)
-![SEO](https://img.shields.io/badge/Technical_SEO-FF9900?style=for-the-badge&logo=google-search-console&logoColor=white)
-![OpenAI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
----
-
-### 📊 Professional Activity
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=nightwebir-blip&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="Mohamed's GitHub Stats" />
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Mohammad Kermani — WordPress and WooCommerce development, technical SEO and digital marketing" width="100%">
 </p>
+
+<p align="center">
+  <a href="#what-i-do">What I do</a> ·
+  <a href="#selected-projects">Selected projects</a> ·
+  <a href="#technical-toolkit">Technical toolkit</a> ·
+  <a href="#contact">Contact</a>
+</p>
+
+## About me
+
+I'm Mohammad Kermani, a web developer and digital marketing specialist focused on building and improving WordPress and WooCommerce websites. I work across custom development, technical SEO and conversion-focused design, connecting the technical implementation to business needs.
+
+My approach combines maintainable code, responsive interfaces and practical performance improvements. I also explore AI integrations and automation for customer support and content workflows.
+
+## What I do
+
+- **WordPress & WooCommerce** — Custom themes and child themes, plugins, product and archive layouts, and store integrations.
+- **Front-end development** — Responsive interfaces with HTML, CSS and JavaScript, including Elementor-based builds.
+- **Technical SEO & performance** — Indexability, site structure, Core Web Vitals, internal linking and on-page improvements.
+- **Integrations & automation** — API integrations, pricing workflows, CRM connections and AI-assisted customer consultation.
+- **Digital marketing** — Search intent, content planning, analytics and conversion-focused landing pages.
+
+## Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [Atineh](https://atineh.com/) | WooCommerce theme development, product experience, Sepidar pricing integration, customer club and AI-assisted sales consultation. |
+| [Rabo Electric](https://raboelectric.com/) | WooCommerce archive and product page improvements, brand filtering and responsive navigation. |
+| [Bonyadgar](https://bonyadgar.com/) | Agency website design, responsive service pages and portfolio experiences. |
+
+These are client website projects. The links lead to the live sites; client code is not published here.
+
+## Technical toolkit
+
+| Area | Tools and technologies |
+| --- | --- |
+| CMS & commerce | WordPress, WooCommerce, Elementor, PHP |
+| Front end | HTML, CSS, JavaScript, React, Next.js |
+| Data & infrastructure | MySQL, Node.js, Linux, REST APIs |
+| Search & analytics | Technical SEO, Google Search Console, GA4, Google Tag Manager |
+| Marketing & automation | Google Ads, CRM integrations, AI-assisted workflows |
+
+## Contact
+
+For web development, e-commerce or technical SEO projects, feel free to get in touch.
+
+- Email: [nightweb.ir@gmail.com](mailto:nightweb.ir@gmail.com)
+- LinkedIn: [Mohammad Kermani](https://www.linkedin.com/in/mohammadkermani/)
