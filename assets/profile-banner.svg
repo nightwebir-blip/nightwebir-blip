@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Mohammad Kermani</title>
+<desc id="desc">WordPress and WooCommerce development, technical SEO and digital marketing</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b32"/><stop offset="1" stop-color="#172d48"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#e9b65c"/><stop offset="1" stop-color="#59c8d5"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a2bdd5" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="#59c8d5" stroke-opacity=".38">
+<path d="M820 300L1000 120 1180 300M870 300L1000 170 1130 300M920 300L1000 220 1080 300"/>
+<path d="M820 120L1000 -60 1180 120 1000 300Z M870 120L1000 -10 1130 120 1000 250Z M920 120L1000 40 1080 120 1000 200Z"/>
+<path d="M760 180H835L920 95M1080 120L1150 50H1200"/>
+</g>
+<g fill="#e9b65c"><circle cx="820" cy="120" r="4"/><circle cx="1000" cy="40" r="4"/><circle cx="1080" cy="120" r="4"/><circle cx="1000" cy="200" r="4"/></g>
+<rect x="54" y="47" width="38" height="4" rx="2" fill="url(#accent)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="54" y="78" fill="#80d6df" font-size="15" font-weight="700" letter-spacing="3">PROFESSIONAL PORTFOLIO</text>
+<text x="51" y="151" fill="#f5f7fb" font-size="57" font-weight="700">Mohammad Kermani</text>
+<text x="54" y="197" fill="#d8e3ef" font-size="25">WordPress &amp; WooCommerce Developer</text>
+<text x="54" y="232" fill="#aabed2" font-size="21">Technical SEO · Digital Marketing · AI Integrations</text>
+</g>
+<rect x="54" y="264" width="570" height="2" rx="1" fill="url(#accent)" opacity=".8"/>
+</svg>
