@@ -49,9 +49,3 @@ For web development, e-commerce or technical SEO projects, feel free to get in t
 
 - Email: [nightweb.ir@gmail.com](mailto:nightweb.ir@gmail.com)
 - LinkedIn: [Mohammad Kermani](https://www.linkedin.com/in/mohammadkermani/)
-
-## Contribution grid demo
-
-The graphic below uses randomly generated sample data for visualization. It does not represent GitHub contributions or work history.
-
-![Demo calendar with synthetic activity data](./assets/contribution-demo.svg)
