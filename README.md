@@ -1,60 +1,49 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Mohammad Kermani — WordPress and WooCommerce development, technical SEO and digital marketing" width="100%">
-</p>
+<img src="./assets/profile-banner.svg" width="100%" alt="Mohammad Kermani — AI &amp; Full-Stack Engineer. AI agents, automation and e-commerce.">
 
 <p align="center">
-  <a href="#what-i-do">What I do</a> ·
-  <a href="#open-source-highlights">Open-source</a> ·
-  <a href="#selected-projects">Selected projects</a> ·
-  <a href="#technical-toolkit">Technical toolkit</a> ·
-  <a href="#contact">Contact</a>
+  <a href="https://github.com/nightwebir-blip/nightwebir-blip/blob/main/RESUME.md"><img src="https://img.shields.io/badge/Resume-FFC76B?style=for-the-badge&amp;labelColor=FFC76B" alt="Resume"></a>
+  <a href="https://bonyadgar.com/services/website-design/#web-portfolio"><img src="https://img.shields.io/badge/Portfolio-15356C?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mohammadkermani/"><img src="https://img.shields.io/badge/LinkedIn-1259BD?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:nightweb.ir@gmail.com"><img src="https://img.shields.io/badge/Email-15356C?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
 
-## About me
+I build software for online stores, from the product search a shopper sees to the ERP integration that keeps prices current. At [Atineh](https://atineh.com/), I worked on both sides of that experience, including an AI assistant for product selection.
 
-I'm Mohammad Kermani, a web developer and digital marketing specialist focused on building and improving WordPress and WooCommerce websites. I work across custom development, technical SEO and conversion-focused design, connecting the technical implementation to business needs.
+## AI engineering & automation
 
-My approach combines maintainable code, responsive interfaces and practical performance improvements. I also explore AI integrations and automation for customer support and content workflows.
+- **[AI Product Advisor](https://github.com/nightwebir-blip/ai-product-advisor)** · A Python shopping assistant that checks stock and budget before passing a shortlist to a local language model. It rejects recommendations with unknown SKUs.
+- **[SEO Analyzer](https://github.com/nightwebir-blip/ai-seo-analyzer)** · A local tool that compares queries with page copy, flags missing metadata and can draft edits for review.
+- **[Laravel Automation Engine](https://github.com/nightwebir-blip/laravel-automation-engine)** · An order router that lets a developer preview which events would fire and why a rule was skipped.
 
-## What I do
+## Full-stack development
 
-- **WordPress & WooCommerce** — Custom themes and child themes, plugins, product and archive layouts, and store integrations.
-- **Front-end development** — Responsive interfaces with HTML, CSS and JavaScript, including Elementor-based builds.
-- **Technical SEO & performance** — Indexability, site structure, Core Web Vitals, internal linking and on-page improvements.
-- **Integrations & automation** — API integrations, pricing workflows, CRM connections and AI-assisted customer consultation.
-- **Digital marketing** — Search intent, content planning, analytics and conversion-focused landing pages.
+I build WooCommerce plugins, Laravel services and React storefronts. I also work on technical SEO, Core Web Vitals and conversion tracking, from product discovery through checkout.
 
-## Open-source highlights
+### Technology stack
 
-| Repository | Stack | Overview |
-|---|---|---|
-| [woo-erp-price-sync](https://github.com/nightwebir-blip/woo-erp-price-sync) | PHP · WooCommerce | Automated SKU-based ERP price and stock sync plugin with WP-Cron, REST trigger (`dry_run`), and audit logging. |
-| [seo-vitals-auditor](https://github.com/nightwebir-blip/seo-vitals-auditor) | Node.js · CLI | Zero-dependency technical SEO and TTFB auditor checking canonicals, meta tags, H1 structure, Open Graph, and JSON-LD (`--json` CI mode). |
-| [nextjs-storefront-starter](https://github.com/nightwebir-blip/nextjs-storefront-starter) | Next.js · TypeScript | Performance-first App Router storefront with a typed WooCommerce REST API v3 client (ISR) and interactive catalog filtering. |
+<img src="https://skillicons.dev/icons?i=python,php,laravel,wordpress,mysql,ts,react,nextjs,nodejs,git,linux&amp;perline=11" width="480" alt="Python, PHP, Laravel, WordPress, MySQL, TypeScript, React, Next.js, Node.js, Git and Linux">
 
-## Selected projects
+### Featured repositories
 
-| Project | Focus |
-| --- | --- |
-| [Atineh](https://atineh.com/) | WooCommerce theme development, product experience, Sepidar pricing integration, customer club and AI-assisted sales consultation. |
-| [Rabo Electric](https://raboelectric.com/) | WooCommerce archive and product page improvements, brand filtering and responsive navigation. |
-| [Bonyadgar](https://bonyadgar.com/) | Agency website design, responsive service pages and portfolio experiences. |
+- [ERP Price Sync](https://github.com/nightwebir-blip/woo-erp-price-sync) — Synchronize WooCommerce prices and stock by SKU with scheduled jobs, dry runs and audit logs.
+- [Next.js Storefront](https://github.com/nightwebir-blip/nextjs-storefront-starter) — Browse a WooCommerce catalog with typed API responses and brand and category filters.
+- [SEO Vitals Auditor](https://github.com/nightwebir-blip/seo-vitals-auditor) — Check response times, canonical URLs, headings and structured data from a Node.js CLI.
 
-These are client website projects. The links lead to the live sites; client code is not published here.
+## Selected client work
 
-## Technical toolkit
+<img src="./assets/client-work.svg" width="100%" alt="Project previews from Atineh, Rabo Electric and Bonyadgar">
 
-| Area | Tools and technologies |
-| --- | --- |
-| CMS & commerce | WordPress, WooCommerce, Elementor, PHP |
-| Front end | HTML, CSS, JavaScript, React, Next.js |
-| Data & infrastructure | MySQL, Node.js, Linux, REST APIs |
-| Search & analytics | Technical SEO, Google Search Console, GA4, Google Tag Manager |
-| Marketing & automation | Google Ads, CRM integrations, AI-assisted workflows |
+**[Atineh](https://atineh.com/) · Pricing and sales support**  
+Shoppers need current prices and a way to compare technical products. I connected Sepidar pricing to WooCommerce, redesigned product pages and worked on the AI sales assistant and Ati Club. [View the price list](https://atineh.com/price-list/)
 
-## Contact
+**[Rabo Electric](https://raboelectric.com/) · Finding the right component**  
+To help buyers narrow a large catalog, I rebuilt category navigation and brand filters and made key specifications easier to compare on mobile.
 
-For web development, e-commerce or technical SEO projects, feel free to get in touch.
+**[Bonyadgar](https://bonyadgar.com/) · From service pages to project enquiries**  
+I built responsive service pages that lead visitors from a description of the work to relevant examples and a contact form. [Browse the portfolio](https://bonyadgar.com/services/website-design/#web-portfolio)
 
-- Email: [nightweb.ir@gmail.com](mailto:nightweb.ir@gmail.com)
-- LinkedIn: [Mohammad Kermani](https://www.linkedin.com/in/mohammadkermani/)
+*The examples above link to live websites. Client source code stays private.*
+
+---
+
+**Working on an AI integration or a storefront?** [Email me](mailto:nightweb.ir@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/mohammadkermani/).
